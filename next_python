@@ -1,0 +1,33 @@
+student={ }
+def add_student(name,grade):
+    student[name]=grade
+
+def update_student(name,grade):
+    if name in student:
+        student[name]=grade
+    else:
+        print(f"No student is found of name{name}")
+
+def main():
+    while True:
+        print("\n student management system")
+        print("1. Add student")
+        print("2. update student")
+        print("3. Exit")
+    
+        choice = int(input("Enter your choice: "))
+        if choice==1:
+            name=input("Enter name: ")
+            grade=int(input("Enter grade of student: "))
+            add_student(name, grade)
+        elif choice==2:
+            name=input("Enter name: ")
+            grade=int(input("Enter garde for update: "))
+            update_student(name,grade)
+        elif choice==3:
+            print("Exitting now!!!")
+            break
+        else:
+            print("Invallid choice!!")
+
+main()
