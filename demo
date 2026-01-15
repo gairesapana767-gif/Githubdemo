@@ -9,3 +9,8 @@ for num in numbers:
         count[num] = 1
 
 print(count)
+student1={"name":"sapana", "roll_no": 15, "Level":"BAchelor"}
+if student1["name"]=="sapana":
+    print(" It is found")
+else:
+    print("Sapana is not found in this dictionary!!!")
